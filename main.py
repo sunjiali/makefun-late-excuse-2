@@ -1,4 +1,4 @@
-"""The funniest one-line excuse for being late."""
+"""The funniest one-line excuse for being late: the alarm negotiated and won."""
 
 import os
 from pathlib import Path
